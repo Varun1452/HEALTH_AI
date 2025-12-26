@@ -1,0 +1,143 @@
+# ========================================
+# ROOT LEVEL GITIGNORE FOR HEALTH_AI PROJECT
+# ========================================
+
+# ========================================
+# SENSITIVE FILES - NEVER COMMIT THESE!
+# ========================================
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# API Keys and credentials
+*.key
+*.pem
+*.p12
+*.pfx
+*.cer
+*.crt
+secrets.json
+credentials.json
+service-account*.json
+**/google-api-key.txt
+**/api-keys.txt
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+*.sql
+db.sqlite3
+database.db
+*.dump
+
+# ========================================
+# OS Files
+# ========================================
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+.Trash-*
+
+# ========================================
+# Dependencies
+# ========================================
+
+# Python
+venv/
+env/
+ENV/
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Node.js
+node_modules/
+.pnp/
+.pnp.*
+
+# ========================================
+# Build outputs
+# ========================================
+
+# Next.js
+.next/
+out/
+build/
+
+# Python
+dist/
+*.egg-info/
+
+# ========================================
+# Logs
+# ========================================
+
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ========================================
+# IDEs
+# ========================================
+
+.vscode/
+.idea/
+*.iml
+*.sublime-project
+*.sublime-workspace
+
+# ========================================
+# Temporary and Cache Files
+# ========================================
+
+*.tmp
+*.temp
+*.cache
+.cache/
+tmp/
+temp/
+
+# ========================================
+# Uploaded/Generated Files
+# ========================================
+
+uploads/
+uploads/*
+!uploads/.gitkeep
